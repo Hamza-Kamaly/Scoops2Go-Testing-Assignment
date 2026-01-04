@@ -21,10 +21,10 @@ This repository contains comprehensive test coverage for the Scoops2Go ice cream
 ### Implemented Unit Tests
 - **Location**: `api/src/test/java/Scoops2Go/scoops2goapi/`
 - **Test Classes**:
-  - `service/OrderServiceTest.java` - 40+ unit tests for business logic
-  - `controller/OrderControllerTest.java` - Integration tests for REST API
+  - `service/OrderServiceTest.java` - 26 unit tests for business logic
+  - `controller/OrderControllerTest.java` - 2 integration tests for REST API
 - **Framework**: JUnit 5 with Mockito
-- **Features**: Parameterized tests (@CsvSource), AAA pattern, USE naming convention
+- **Features**: 28 automated tests in total, Parameterized tests (@CsvSource), AAA pattern, USE naming convention
 
 ### Defect Report
 - **Location**: TBD (will be created after manual testing)
