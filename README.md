@@ -5,13 +5,31 @@ Welcome! This repository contains starter code for the Scoops2Go system. Your ta
 
 ## Your details
 
-Name: **TODO**
-Student ID: **TODO**
+Name: **Hamza Kamaly**
+Student ID: **23679613**
 
 ## Summary of work
 
-**TODO:** Provide a short summary of the work you have done here. This will not be marked directly, but will help your assessors to navigate the repository. As a minimum, you should highlight:
+This repository contains comprehensive test coverage for the Scoops2Go ice cream delivery system.
 
-- The location of your test case design specification.
-- The location of implemented unit tests.
-- The location of your defect report.
+### Test Case Design Specification
+- **Location**: `Test_Case_Design_Specification.md` (root directory)
+- **Content**: 44 detailed test cases covering all key features
+- **Techniques**: Equivalence Class Partitioning (ECP) and Boundary Value Analysis (BVA)
+- **Coverage**: Treat validation, basket management, pricing, delivery fees, seasonal surcharge, 5 promotion codes, and delivery duration
+
+### Implemented Unit Tests
+- **Location**: `api/src/test/java/Scoops2Go/scoops2goapi/`
+- **Test Classes**:
+  - `service/OrderServiceTest.java` - 40+ unit tests for business logic
+  - `controller/OrderControllerTest.java` - Integration tests for REST API
+- **Framework**: JUnit 5 with Mockito
+- **Features**: Parameterized tests (@CsvSource), AAA pattern, USE naming convention
+
+### Defect Report
+- **Location**: TBD (will be created after manual testing)
+
+### CI/CD Pipeline
+- **Location**: `.github/workflows/tests.yml`
+- **Status**: Automated tests run on every push to main/master branch
+- **Check**: See GitHub Actions tab for test results
